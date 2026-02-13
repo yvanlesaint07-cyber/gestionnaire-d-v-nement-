@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1747830744 source:c:\users\stranger ojes\desktop\g_evenements\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
